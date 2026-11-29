@@ -1,0 +1,2 @@
+# solomedia.github.io
+hosting
